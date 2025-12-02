@@ -6,7 +6,7 @@ This document tracks the current status of the project, including active work, c
 
 **Status:** 🟢 Active Development
 
-**Last Updated:** 2024
+**Last Updated:** 2025
 
 ## Active Work
 
