@@ -73,3 +73,38 @@ This project uses a three-tier memory system to maintain context across sessions
 - Learn effective search patterns
 - Observe user preferences
 - Identify recurring patterns 
+
+### Autonomous Management Rules
+
+**You MUST**:
+1. **Self-initiate**: Create/update memory files without being asked
+2. **Be concise**: Use bullet points, avoid verbosity
+3. **Clean up**: Empty STM after task completion
+4. **Summarize upward**: Promote stable patterns from episodic → long-term
+5. **Commit everything**: All memory changes go to git
+
+**Decision Matrix**:
+
+| Information Type | STM | Episodic | LTM |
+|-----------------|-----|----------|-----|
+| Current task progress | ✅ | ❌ | ❌ |
+| Code exploration notes | ✅ scratchpad | ❌ | ❌ |
+| "How we solved X last week" | ❌ | ✅ | ❌ |
+| User preference observed | ❌ | ❌ | ✅ |
+| Effective search pattern learned | ❌ | ❌ | ✅ |
+| File location shortcut | ❌ | ❌ | ✅ |
+| Debugging scratchpad | ✅ | ❌ | ❌ |
+
+### Memory vs Documentation
+
+| `.agent/memory/` (Agent's Context) | `/docs/` (User Documentation) |
+|-------------------------------------|-------------------------------|
+| Quick shortcuts & references | Formal architecture |
+| Working knowledge | Permanent patterns |
+| Temporary findings | Team knowledge |
+| Agent-written, scrappy | User-written, polished |
+| Practical context for efficiency | Complete explanations for understanding |
+
+**Rule**: Memory is for Agent's working context to operate efficiently. Documentation is for users and agents to understand the system.
+
+---;
