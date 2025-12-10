@@ -1,6 +1,8 @@
 # Todo List Application - Implementation Plan
 
-This document outlines the step-by-step implementation plan for a todo list application with SQLite persistence, user management, and sharing capabilities. All tasks follow the best practices documented in the `docs/` folder.
+This document outlines the step-by-step implementation plan for a todo list application with SQLite persistence, user management, and sharing capabilities. 
+Please only implement one feature at a time, stop the implementation after the feature and update the TASKS.md file.
+All tasks follow the best practices documented in the `docs/` folder.
 
 ## Project Overview
 
