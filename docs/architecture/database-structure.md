@@ -1,10 +1,10 @@
 # Database Structure
 
-This document describes the database structure and organization. This project uses PostgreSQL with Prisma ORM, not Firebase. For Firebase-specific projects, refer to Firebase documentation.
+This document describes the database structure and organization. This project uses SQLite with Prisma ORM, not Firebase. For Firebase-specific projects, refer to Firebase documentation.
 
-## Database: PostgreSQL
+## Database: SQLite
 
-- **Version**: PostgreSQL 14+
+- **Version**: SQLite 3+
 - **ORM**: Prisma Client
 - **Migrations**: Prisma Migrate
 - **Connection**: Managed via Prisma Client
@@ -16,7 +16,7 @@ The database schema is defined in `prisma/schema.prisma`. See [Data Model](./dat
 ## Table Naming Conventions
 
 - Tables use PascalCase in Prisma schema (e.g., `User`, `Post`)
-- Prisma maps to snake_case in PostgreSQL (e.g., `users`, `posts`)
+- Prisma maps to snake_case in SQLite (e.g., `users`, `posts`)
 - Use singular nouns for model names
 - Use descriptive, clear names
 
@@ -87,10 +87,10 @@ export default prisma;
 
 ### Connection Pooling
 
-Prisma handles connection pooling automatically. Configure in `DATABASE_URL`:
+SQLite uses file-based storage. Configure in `DATABASE_URL`:
 
 ```
-postgresql://user:password@host:5432/database?connection_limit=10&pool_timeout=20
+file:./dev.db
 ```
 
 ## Query Optimization
@@ -155,8 +155,8 @@ postgresql://user:password@host:5432/database?connection_limit=10&pool_timeout=2
 ## Environment-Specific Configuration
 
 ### Development
-- Local PostgreSQL instance
-- Connection: `postgresql://localhost:5432/app_dev`
+- Local SQLite database file
+- Connection: `file:./dev.db`
 - Logging: Full query logging enabled
 
 ### Staging

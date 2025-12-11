@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - TypeScript configuration for frontend and backend
 - React application scaffold
 - Express.js API server setup
-- PostgreSQL database with Prisma ORM
+- SQLite database with Prisma ORM
 - Docker containerization
 
 ### Changed

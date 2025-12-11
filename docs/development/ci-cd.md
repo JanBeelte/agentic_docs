@@ -126,16 +126,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     needs: build
-    services:
-      postgres:
-        image: postgres:14
-        env:
-          POSTGRES_PASSWORD: postgres
-        options: >-
-          --health-cmd pg_isready
-          --health-interval 10s
-          --health-timeout 5s
-          --health-retries 5
+    # SQLite is file-based, no service needed
     steps:
       - uses: actions/checkout@v3
       - uses: actions/setup-node@v3
@@ -212,14 +203,14 @@ jobs:
 
 - **Purpose**: Local development
 - **Deployment**: Manual (`docker-compose up`)
-- **Database**: Local PostgreSQL
+- **Database**: Local SQLite
 - **URL**: `http://localhost:3000`
 
 ### Staging
 
 - **Purpose**: Pre-production testing
 - **Deployment**: Automatic on merge to `develop`
-- **Database**: Staging PostgreSQL instance
+- **Database**: Staging SQLite instance
 - **URL**: `https://staging.example.com`
 - **Access**: Team members only
 
@@ -227,7 +218,7 @@ jobs:
 
 - **Purpose**: Live application
 - **Deployment**: Manual approval required
-- **Database**: Production PostgreSQL (backed up)
+- **Database**: Production SQLite (backed up)
 - **URL**: `https://example.com`
 - **Monitoring**: Full monitoring and alerting enabled
 

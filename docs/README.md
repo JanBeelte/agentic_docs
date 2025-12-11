@@ -7,7 +7,7 @@ This directory contains comprehensive documentation to guide AI agents in creati
 This is a modern fullstack web application built with:
 - **Frontend**: React 18+ with TypeScript
 - **Backend**: Node.js/Express with TypeScript
-- **Database**: PostgreSQL with Prisma ORM
+- **Database**: SQLite with Prisma ORM
 - **Authentication**: JWT-based authentication
 - **Deployment**: Docker containers on cloud infrastructure
 
@@ -45,7 +45,7 @@ When generating code for this project:
 - **React**: Component library and UI framework
 - **TypeScript**: Type-safe JavaScript
 - **Node.js/Express**: Backend runtime and framework
-- **PostgreSQL**: Relational database
+- **SQLite**: Relational database
 - **Prisma**: Type-safe database ORM
 - **JWT**: Authentication tokens
 - **Docker**: Containerization

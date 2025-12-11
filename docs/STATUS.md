@@ -22,7 +22,7 @@ This document tracks the current status of the project, including active work, c
 - [x] TypeScript configuration established
 - [x] React application scaffolded
 - [x] Express.js backend API setup
-- [x] PostgreSQL database with Prisma ORM configured
+- [x] SQLite database with Prisma ORM configured
 - [x] Docker containerization setup
 
 ## Upcoming Priorities

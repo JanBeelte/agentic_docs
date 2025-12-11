@@ -8,7 +8,7 @@ This document describes the development workflow and processes for the TypeScrip
 
 - **Node.js**: v18+ (use nvm to manage versions)
 - **npm**: v9+ (comes with Node.js)
-- **PostgreSQL**: v14+ (local or Docker)
+- **SQLite**: Latest version (local file-based)
 - **Git**: Latest version
 - **Docker**: v20+ (for local development)
 - **VS Code**: Recommended IDE with extensions
@@ -49,8 +49,8 @@ This document describes the development workflow and processes for the TypeScrip
 
 4. **Setup Database**
    ```bash
-   # Start PostgreSQL with Docker
-   docker-compose up -d postgres
+   # SQLite is file-based, no Docker needed
+   # Database file will be created automatically
    
    # Run migrations
    cd backend

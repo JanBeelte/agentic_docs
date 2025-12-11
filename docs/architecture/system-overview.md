@@ -33,7 +33,7 @@ This document provides a high-level overview of the system architecture for our 
 
 ### Database Layer
 
-- **PostgreSQL**: Relational database for structured data
+- **SQLite**: Relational database for structured data
 - **Prisma ORM**: Type-safe database client with migrations
 - **Migrations**: Version-controlled schema changes
 
@@ -62,7 +62,7 @@ This document provides a high-level overview of the system architecture for our 
   - Jest for testing
 
 - **Database**:
-  - PostgreSQL 14+
+  - SQLite 3+
   - Prisma Migrate for schema management
 
 - **Infrastructure**:
@@ -98,7 +98,7 @@ This document provides a high-level overview of the system architecture for our 
                        │              │ Prisma Client
                        │              │
 ┌──────────────────────┼──────────────┼───────────────────┐
-│              PostgreSQL Database                         │
+│              SQLite Database                             │
 │  ┌──────────┐  ┌──────────┐  ┌──────────┐             │
 │  │   Users  │  │  Posts   │  │ Comments │             │
 │  └──────────┘  └──────────┘  └──────────┘             │
